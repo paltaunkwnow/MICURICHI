@@ -56,7 +56,7 @@ x-servicio-node: &servicio-node
 services:
   postgis:
     <<: *comun
-    image: postgis/postgis:18-3.6
+    image: postgis/postgis:18-3.7
     container_name: curichi-postgis
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-curichi}
